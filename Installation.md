@@ -5,4 +5,5 @@ If this is not possible, I recommend you download the repository and place the f
 Or add this line of code to the beginning of **the code using** this module. Do not add this code to the code here unless you want to test it on your machine directly (i.e. launch each module contained within the package directly without another script).
 
 `import sys`
+
 `sys.path.append(r'path\to\module\')`
